@@ -1,7 +1,7 @@
 {
- "version": "1.1.1",
- "file": "ConsoTarget_Setup_1_1_1.exe",
- "sha256": "d2cdd9b1c86ea6b06c7d70752e72993b7c4a62ff63c6302b32c7c3f808ca5b01",
+ "version": "1.1.2",
+ "file": "ConsoTarget_Setup_1_1_2.exe",
+ "sha256": "dcc5996cab6a5e0223952494291f24eead2270d7e1bd342a9a1a596805b2457f",
  "changelog": {
   "ru": "— Первая версия Conso Target: нормы координаторов по часам, разбивка боксов по складам\n— Реальный сбор из WMS (подписанные запросы страницы), история в SQLite\n— Пресеты смен (дневные/ночные, через полночь), автовход, скрытый режим Chrome\n— Автообновление через этот репозиторий",
   "en": "— First Conso Target release: hourly coordinator norms, warehouse box split\n— Real WMS collection (page-signed requests), SQLite history\n— Shift presets (day/night, past midnight), auto-login, hidden Chrome mode\n— Auto-update via this repository",
