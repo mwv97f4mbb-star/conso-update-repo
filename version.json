@@ -1,10 +1,10 @@
 {
- "version": "1.1.2",
- "file": "ConsoTarget_Setup_1_1_2.exe",
- "sha256": "dcc5996cab6a5e0223952494291f24eead2270d7e1bd342a9a1a596805b2457f",
+ "version": "1.1.3",
+ "file": "ConsoTarget_Setup_1_1_3.exe",
+ "sha256": "a4da86f0dfe2ac00318fbc22563866e4e466817d54809bd9dae5795e92f6246d",
  "changelog": {
-  "ru": "— Первая версия Conso Target: нормы координаторов по часам, разбивка боксов по складам\n— Реальный сбор из WMS (подписанные запросы страницы), история в SQLite\n— Пресеты смен (дневные/ночные, через полночь), автовход, скрытый режим Chrome\n— Автообновление через этот репозиторий",
-  "en": "— First Conso Target release: hourly coordinator norms, warehouse box split\n— Real WMS collection (page-signed requests), SQLite history\n— Shift presets (day/night, past midnight), auto-login, hidden Chrome mode\n— Auto-update via this repository",
-  "pl": "— Pierwsza wersja Conso Target: normy koordynatorów godzinowych, podział boxów wg magazynów\n— Prawdziwy zbiór z WMS (podpisane żądania strony), historia SQLite\n— Presety zmian (dzienne/nocne, przez północ), auto-login, ukryty Chrome\n— Autoaktualizacja przez to repozytorium"
+  "ru": "— Вкладка «История»: нормы за любой день (дата + пресет), ночная — по дате старта\n— Рейтинг операторов: боксы за день, боксы всего, активные часы, % нормы\n— Копирование таблиц в буфер (TSV — вставляется в Excel)\n— Changelog в диалоге обновления теперь из CHANGELOG.md (этот файл)",
+  "en": "— Вкладка «История»: нормы за любой день (дата + пресет), ночная — по дате старта\n— Рейтинг операторов: боксы за день, боксы всего, активные часы, % нормы\n— Копирование таблиц в буфер (TSV — вставляется в Excel)\n— Changelog в диалоге обновления теперь из CHANGELOG.md (этот файл)",
+  "pl": "— Вкладка «История»: нормы за любой день (дата + пресет), ночная — по дате старта\n— Рейтинг операторов: боксы за день, боксы всего, активные часы, % нормы\n— Копирование таблиц в буфер (TSV — вставляется в Excel)\n— Changelog в диалоге обновления теперь из CHANGELOG.md (этот файл)"
  }
 }
